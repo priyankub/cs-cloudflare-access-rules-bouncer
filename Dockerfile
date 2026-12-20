@@ -1,5 +1,5 @@
 # Stdlib-only Python: nothing to install, so the image is the base plus one file.
-FROM python:3.13-alpine@sha256:2d9aefe2fef018a7eb2c13064c89c71929800fd2e5dccdbf52ea5da5bb8d929a
+FROM python:3.13-alpine@sha256:2dafa4c95926379dcc636436837cce19e084c7c42cf65f141e011529febca06e
 COPY bouncer.py /app/bouncer.py
 USER nobody
 ENV PYTHONUNBUFFERED=1
